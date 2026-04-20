@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    color: rgb(158, 144, 189);
+    font-size: 50px;
+    text-align: center;
+    background-color: black;
+    width: auto;
+}
+nav{
+    text-align: center;
+    background-color: black;
+    padding: 10px;
+}
+a{
+    padding: 10px;
+    color: aliceblue;
+    text-decoration: none;
+    font-weight: bold;
+}
+a:hover{
+    color: rgb(158, 144, 189);
+}
+.lista {
+    padding: 20px;
+}
+.container-inicio{
+    background-color: rgb(255, 255, 255);
+    color: rgb(75, 65, 99);
+    text-align: center;
+    width: 500px;
+    box-shadow: 0 0 100px black;
+    margin: 20px auto;
+}
+.container-canciones{
+    background-color: rgb(255, 255, 255);
+    color: rgb(75, 65, 99);
+    width: 500px;
+    box-shadow: 0 0 100px black;
+    margin: 20px auto;
+    display: grid;
+    justify-content: center;  
+}
+main h1{
+    text-align: center;
+}
+h1{
+    font-size: 30px;
+    padding-top: 20px;
+}
+p {
+    padding: 10px;
+}
+img{
+    width: 150px;
+    padding: 10px;
+}
+footer{
+    background-color: black;
+    color: aliceblue;
+    text-align: center;
+    padding: 10px;
+    display: grid;
+    grid-template-columns:1fr 1fr 1fr;
+}
